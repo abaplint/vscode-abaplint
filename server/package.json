@@ -16,9 +16,9 @@
 		"@types/node": "^22.20.7"
 	},
 	"dependencies": {
-		"@abaplint/core": "^2.120.127",
+		"@abaplint/core": "^2.120.136",
 		"vscode-uri": "^3.2.0",
-		"glob": "^14.0.4",
+		"glob": "^14.0.8",
     "json5": "^2.2.3",
 		"vscode-languageserver-textdocument": "^1.0.14",
 		"vscode-languageserver": "^10.1.1"
