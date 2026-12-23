@@ -68,7 +68,12 @@ export class Help {
         "abaplint_help",
         "abaplint help",
         {viewColumn: vscode.ViewColumn.Beside, preserveFocus: true},
-        {enableFindWidget: true, enableCommandUris: true, enableScripts: true}
+        {
+          enableFindWidget: true,
+          // only the commands linked to in the help, see onHelp() in the server
+          enableCommandUris: ["vscode.open", "abaplint.load.different.config"],
+          enableScripts: true,
+        }
       );
       this.helpPanel.onDidDispose(() => { this.helpPanel = undefined; });
     } else {
